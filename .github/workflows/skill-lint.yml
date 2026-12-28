@@ -51,6 +51,9 @@ jobs:
       - name: Validate skill routing (skill_map self-check)
         run: python3 engine/skill_map.py
 
+      - name: Run vulnerability-researcher Research Pack tests
+        run: python3 -m unittest discover -s skills/vulnerability-researcher/tests -v
+
       - name: Check the bundled CLI skill and report index
         run: python3 scripts/gen_skill_index.py --check
 
