@@ -31,6 +31,7 @@ GROUPS = [
     ("Reporting & validation", lambda n: n in {
         "report-writing", "triage-validation", "bugcrowd-reporting", "evidence-hygiene",
         "redteam-report-template", "mid-engagement-ir-detection"}),
+    ("Quality control", lambda n: n == "review"),
 ]
 
 
