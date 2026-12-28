@@ -107,7 +107,7 @@ All **86 skills** in the bundle, grouped by domain. Each auto-loads when your pr
 | `bug-bounty` | Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. | — |
 | `redteam-mindset` | Red-team operator discipline — the mindset corrections that separate offensive testing from defensive WAPT. | 1 |
 | `regression-hunting` | Diff-based re-testing — surfaces new assets, new ranked endpoints, tech-stack drift, status-code flips, and new secrets since the last recon snapshot (`cbh diff` / `/diff`), so re-runs on a target find fresh surface instead of re-reading surface already cleared. | — |
-| `vulnerability-researcher` | Deep, evidence-driven research on a vulnerability class, producing a traceable Research Pack for a separate Skill Engineer. | — |
+| `vulnerability-researcher` | Deep vulnerability research and evidence-driven investigation of a specific vulnerability class for bug bounty methodology engineering. | — |
 
 ## Reporting & validation (7)
 
