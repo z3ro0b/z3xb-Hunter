@@ -1,6 +1,6 @@
 {
   "name": "claude-bughunter",
-  "description": "85-skill bug-hunting & external red-team bundle for Claude Code — 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains (M365/Entra, Okta, SharePoint, vCenter, SSL-VPN, APK/iOS), recon/OSINT, reporting & validation gates, and Burp MCP integration. Skills auto-load by topic; 16 slash commands included.",
+  "description": "86-skill bug-hunting & external red-team bundle for Claude Code — 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains (M365/Entra, Okta, SharePoint, vCenter, SSL-VPN, APK/iOS), recon/OSINT, reporting & validation gates, and Burp MCP integration. Skills auto-load by topic; 17 slash commands included.",
   "version": "2.1.0",
   "author": {
     "name": "Sachin Sharma",
@@ -27,7 +27,9 @@
   "mcpServers": {
     "hackerone": {
       "command": "python3",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/hackerone/server.py"],
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/hackerone/server.py"
+      ],
       "env": {
         "HACKERONE_API_USERNAME": "${user_config.hackerone_api_username}",
         "HACKERONE_API_TOKEN": "${user_config.hackerone_api_token}"

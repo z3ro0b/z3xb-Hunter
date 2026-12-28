@@ -1,0 +1,19 @@
+{
+  "description": "Opt-in independent Review gate for skill executions that emit CBH_REVIEW_RUN.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/review_stop_hook.py"
+            ],
+            "timeout": 950
+          }
+        ]
+      }
+    ]
+  }
+}
